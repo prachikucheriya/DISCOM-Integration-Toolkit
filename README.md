@@ -62,7 +62,7 @@ Discom-project/
 
 ## Repository
 
-Public GitHub: [prachikucheriya/discom-integration-toolkit](https://github.com/prachikucheriya/discom-integration-toolkit)
+Public GitHub: [prachikucheriya/DISCOM-Integration-Toolkit](https://github.com/prachikucheriya/DISCOM-Integration-Toolkit)
 
 Linked from the portfolio **DISCOM Integration Toolkit** card as the project source.
 
